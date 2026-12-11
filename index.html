@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Евакуатор 24/7 — демо-сайт</title>
+<meta name="claude:search" content="Демо-лендинг для служби евакуатора 24/7: ціни на евакуацію легкових авто, позашляховиків і мікроавтобусів, калькулятор орієнтовної вартості, переваги, відгуки і заявка. Чорно-жовтий сайт з великою кнопкою дзвінка, як типовий сайт евакуатора або автодопомоги на дорозі.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* План: чёрный + жёлтый (дорожная тема), всё ради кнопки звонка, мобайл в первую очередь */
+:root{--bg:#f4f4f1;--card:#fff;--ink:#141414;--muted:#5f5f5a;--dark:#121212;--y:#ffc400;--y2:#ffd54a;--line:#e4e3dc;--ok:#1aa36b}
+@media (prefers-color-scheme:dark){:root{--bg:#0d0d0d;--card:#171717;--ink:#f2f2ee;--muted:#a3a39b;--line:#2a2a28}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(26px,4vw,36px);font-weight:800;letter-spacing:-.02em;margin-bottom:10px}
+.sub{color:var(--muted);margin-bottom:32px;max-width:620px}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:#141414;font-weight:800;text-decoration:none;border:0;border-radius:14px;padding:16px 26px;font-size:17px;cursor:pointer;font-family:inherit;transition:background .2s}
+.btn:hover{background:var(--y2)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.3)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo-bar{background:#fff3c4;color:#6b5000;text-align:center;font-size:13px;padding:7px 12px;font-weight:600}
+header{background:var(--dark);color:#fff;position:sticky;top:0;z-index:10;border-bottom:3px solid var(--y)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em}
+.logo span{color:var(--y)}
+.live{display:flex;align-items:center;gap:8px;font-size:13px;color:#bdbdb5}
+.dot{width:9px;height:9px;border-radius:50%;background:#2fd17a;box-shadow:0 0 0 0 rgba(47,209,122,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(47,209,122,0)}100%{box-shadow:0 0 0 0 rgba(47,209,122,0)}}
+.hphone{color:#fff;text-decoration:none;font-weight:800;font-size:18px}
+@media (max-width:820px){.live{display:none}.hphone{font-size:16px}}
+</style>
+<div class="demo-bar">Демо-приклад сайту. Назва, телефон і відгуки вигадані — замінюються на ваші.</div>
+<header>
+  <div class="wrap">
+    <div class="logo">
+      <svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="#ffc400" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18V9h9l4 5h8v4"/><path d="M23 14l8-10"/><path d="M31 4v5"/><circle cx="8" cy="19" r="2.6"/><circle cx="21" cy="19" r="2.6"/></svg>
+      ЕВАКУАТОР<span>24/7</span>
+    </div>
+    <div class="live"><span class="dot"></span>Евакуатор вільний · приїде за 20–40 хв</div>
+    <a class="hphone" href="tel:+380000000000">+380 00 000 00 00</a>
+  </div>
+</header>
+
+<style>
+.hero{background:radial-gradient(1200px 500px at 80% 0%,#2a2a22 0%,#121212 60%);color:#fff;padding:72px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.badge{display:inline-block;background:rgba(255,196,0,.12);color:var(--y);border:1px solid rgba(255,196,0,.4);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;margin-bottom:20px}
+.hero h1{font-size:clamp(34px,5.6vw,58px);line-height:1.05;font-weight:800;letter-spacing:-.03em;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero p{color:#c9c9c1;font-size:18px;margin-bottom:28px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
+.facts b{display:block;font-size:26px;color:#fff}
+.facts span{color:#a3a39b;font-size:14px}
+.calc{background:#1c1c1a;border:1px solid #33332e;border-radius:24px;padding:26px}
+.calc h3{font-size:20px;margin-bottom:4px}
+.calc .s{color:#a3a39b;font-size:14px;margin-bottom:16px}
+.calc label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px;color:#ddd}
+.calc select,.calc input[type=range]{width:100%}
+.calc select{padding:12px;border-radius:12px;border:1px solid #3a3a34;background:#121212;color:#fff;font:inherit;font-size:16px}
+.calc input[type=range]{accent-color:var(--y)}
+.km{display:flex;justify-content:space-between;font-size:14px;color:#a3a39b}
+.total{margin-top:18px;padding-top:16px;border-top:1px solid #33332e;display:flex;justify-content:space-between;align-items:baseline}
+.total b{font-size:30px;color:var(--y)}
+.calc .btn{width:100%;justify-content:center;margin-top:16px}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero{padding:48px 0 56px}}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="badge">🚨 Цілодобово, без вихідних</div>
+      <h1>Евакуатор за <em>30 хвилин</em> по місту та області</h1>
+      <p>Заглохла машина, ДТП чи не заводиться в мороз — приїдемо, акуратно завантажимо і доставимо куди скажете. Ціну називаємо одразу по телефону.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+380000000000">📞 Викликати евакуатор</a>
+        <a class="btn ghost" href="#contact">Написати у Viber</a>
+      </div>
+      <div class="facts">
+        <div><b>20–40 хв</b><span>подача по місту</span></div>
+        <div><b>від 900 грн</b><span>евакуація</span></div>
+        <div><b>24/7</b><span>без вихідних</span></div>
+      </div>
+    </div>
+    <div class="calc">
+      <h3>Скільки коштуватиме?</h3>
+      <p class="s">Орієнтовний розрахунок за 10 секунд</p>
+      <label for="car">Тип авто</label>
+      <select id="car">
+        <option value="900">Легкове авто</option>
+        <option value="1200">Позашляховик / кросовер</option>
+        <option value="1500">Мікроавтобус до 3,5 т</option>
+        <option value="1000">Мотоцикл / квадроцикл</option>
+      </select>
+      <label for="dist">Відстань: <span id="kmv">15</span> км</label>
+      <input type="range" id="dist" min="1" max="150" value="15">
+      <div class="km"><span>1 км</span><span>150 км</span></div>
+      <label for="extra">Ситуація</label>
+      <select id="extra">
+        <option value="0">Авто на ходу / просто не заводиться</option>
+        <option value="400">Після ДТП, заблоковані колеса</option>
+        <option value="600">Застряг у кюветі, потрібна лебідка</option>
+      </select>
+      <div class="total"><span>Орієнтовно:</span><b id="price"></b></div>
+      <a class="btn" href="tel:+380000000000">Викликати за цією ціною</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;border-top:4px solid var(--y)}
+.svc .ic{font-size:30px;margin-bottom:8px}
+.svc h3{font-size:17px;margin-bottom:4px}
+.svc p{color:var(--muted);font-size:15px;margin-bottom:10px}
+.svc b{font-size:16px}
+</style>
+<section>
+  <div class="wrap">
+    <h2>Послуги та ціни</h2>
+    <p class="sub">Ціна по місту фіксована. За межами міста — додатково за кілометр. Ціни приблизні, для прикладу.</p>
+    <div class="svc">
+      <div><div class="ic">🚗</div><h3>Легкові авто</h3><p>Седани, хетчбеки, універсали. Ломана платформа.</p><b>від 900 грн</b></div>
+      <div><div class="ic">🚙</div><h3>Позашляховики</h3><p>Кросовери та джипи до 3 т, у тому числі з повним приводом.</p><b>від 1 200 грн</b></div>
+      <div><div class="ic">🚐</div><h3>Мікроавтобуси</h3><p>Бусики та легкі вантажівки до 3,5 т.</p><b>від 1 500 грн</b></div>
+      <div><div class="ic">💥</div><h3>Після ДТП</h3><p>Евакуація з заблокованими колесами, маніпулятор.</p><b>від 1 300 грн</b></div>
+      <div><div class="ic">🔋</div><h3>Запуск акумулятора</h3><p>Прикурювання в мороз, якщо не заводиться.</p><b>від 400 грн</b></div>
+      <div><div class="ic">🛣️</div><h3>По області та Україні</h3><p>Міжміська евакуація, доставка авто в інше місто.</p><b>від 25 грн/км</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dark{background:var(--dark);color:#fff}
+.dark .sub{color:#a3a39b}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;counter-reset:s}
+.step{position:relative;padding-top:56px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:12px;background:var(--y);color:#141414;font-weight:800;display:grid;place-items:center;font-size:18px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{color:#a3a39b;font-size:15px}
+</style>
+<section class="dark">
+  <div class="wrap">
+    <h2>Як це працює</h2>
+    <p class="sub">Від дзвінка до доставки авто — без зайвих питань і очікування.</p>
+    <div class="steps">
+      <div class="step"><h3>Дзвінок</h3><p>Скажіть, де ви і що з машиною. Ціну назвемо одразу.</p></div>
+      <div class="step"><h3>Подача 20–40 хв</h3><p>Надішлемо номер евакуатора і час прибуття у Viber.</p></div>
+      <div class="step"><h3>Акуратне завантаження</h3><p>Кріпимо м'якими ременями за колеса, без подряпин.</p></div>
+      <div class="step"><h3>Доставка</h3><p>На СТО, додому або на штрафмайданчик. Оплата готівкою або на карту.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.why div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.why h3{font-size:17px;margin-bottom:4px}
+.why p{color:var(--muted);font-size:15px}
+.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:8px}
+.rv div{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--card)}
+.stars{color:#f5a623;letter-spacing:2px;margin-bottom:8px}
+.rv p{font-size:15px;margin-bottom:12px}
+.rv small{color:var(--muted)}
+.sample{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 8px;margin-bottom:16px}
+</style>
+<section>
+  <div class="wrap">
+    <h2>Чому дзвонять нам</h2>
+    <p class="sub">Свій евакуатор і водій, а не диспетчерська, яка шукає вільну машину.</p>
+    <div class="why">
+      <div><h3>⏱ Швидко</h3><p>Евакуатор завжди на ходу, подача по місту — до 40 хвилин.</p></div>
+      <div><h3>💬 Ціна наперед</h3><p>Називаємо вартість по телефону. На місці ціна не росте.</p></div>
+      <div><h3>🛡 Обережно</h3><p>М'які ремені, досвідчений водій, жодної подряпини.</p></div>
+      <div><h3>🌙 Вночі теж</h3><p>Працюємо цілодобово, у свята та в будь-яку погоду.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="reviews">
+  <div class="wrap">
+    <h2>Відгуки</h2>
+    <span class="sample">Приклад — тут будуть ваші реальні відгуки з Google</span>
+    <div class="rv">
+      <div><div class="stars">★★★★★</div><p>Машина заглохла на трасі вночі. Приїхали за 35 хвилин, ціну назвали одразу, довезли до СТО. Дуже виручили!</p><b>Сергій</b> <small>· траса, вночі</small></div>
+      <div><div class="stars">★★★★★</div><p>Після ДТП колеса не крутились. Завантажили маніпулятором дуже акуратно. Рекомендую.</p><b>Марина</b> <small>· після ДТП</small></div>
+      <div><div class="stars">★★★★★</div><p>У мороз не завівся кросовер. Спочатку пробували прикурити, не вийшло — одразу відвезли в сервіс. Чесно і швидко.</p><b>Віталій</b> <small>· позашляховик</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--dark);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact .sub{color:#c9c9c1}
+.big{display:block;font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--y);text-decoration:none;margin:6px 0 18px}
+.msg{display:flex;gap:10px;flex-wrap:wrap}
+.msg a{background:rgba(255,255,255,.1);color:#fff;text-decoration:none;padding:10px 16px;border-radius:12px;font-weight:600;font-size:15px}
+.tip{margin-top:24px;background:rgba(255,196,0,.08);border:1px solid rgba(255,196,0,.3);border-radius:14px;padding:16px;font-size:15px;color:#ddd}
+form{background:var(--card);color:var(--ink);border-radius:22px;padding:28px}
+form h3{font-size:22px;margin-bottom:4px}
+form .s{color:var(--muted);font-size:14px;margin-bottom:14px}
+form label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
+form input,form select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink)}
+form input:focus,form select:focus{outline:2px solid var(--y);border-color:transparent}
+form .btn{width:100%;justify-content:center;margin-top:18px}
+.legal{font-size:12px;color:var(--muted);margin-top:10px}
+.done{display:none;text-align:center;padding:30px 0}
+.done .ok{font-size:48px;color:var(--ok)}
+@media (max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Потрібен евакуатор зараз?</h2>
+      <p class="sub">Найшвидше — подзвонити. Або залиште заявку, передзвонимо за 2 хвилини.</p>
+      <a class="big" href="tel:+380000000000">+380 00 000 00 00</a>
+      <div class="msg"><a href="#contact">Viber</a><a href="#contact">Telegram</a></div>
+      <div class="tip">💡 Якщо ви на трасі — увімкніть аварійку, виставте знак і відійдіть за відбійник. Ми вже їдемо.</div>
+    </div>
+    <form id="f">
+      <div id="fields">
+        <h3>Швидка заявка</h3>
+        <p class="s">Передзвонимо протягом 2 хвилин</p>
+        <label for="p">Телефон</label><input id="p" type="tel" required placeholder="+380" inputmode="tel">
+        <label for="w">Де ви зараз?</label><input id="w" placeholder="Вулиця, траса або орієнтир">
+        <label for="c">Що з авто?</label>
+        <select id="c"><option>Не заводиться</option><option>ДТП</option><option>Застряг</option><option>Інше</option></select>
+        <button class="btn" type="submit">Викликати евакуатор</button>
+        <p class="legal">Натискаючи кнопку, ви погоджуєтесь на обробку персональних даних для зворотного зв'язку.</p>
+      </div>
+      <div class="done" id="done"><div class="ok">✓</div><h3>Заявку прийнято!</h3><p class="s">У демо-версії заявка нікуди не надсилається. На робочому сайті вона одразу приходить водію в Telegram.</p></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#0a0a0a;color:#7d7d76;font-size:14px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mcall{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;justify-content:center;box-shadow:0 8px 24px rgba(255,196,0,.45)}
+@media (max-width:820px){.mcall{display:flex}footer{padding-bottom:90px}}
+</style>
+<footer><div class="wrap"><span>© 2026 Евакуатор 24/7 · ФОП (вказується реальне ПІБ)</span><span>Демо-сайт</span></div></footer>
+<a class="btn mcall" href="tel:+380000000000">📞 Викликати евакуатор</a>
+
+<script>
+(function(){
+  var car=document.getElementById('car'),dist=document.getElementById('dist'),extra=document.getElementById('extra'),kmv=document.getElementById('kmv'),price=document.getElementById('price');
+  function calc(){
+    var km=+dist.value,base=+car.value,add=+extra.value;
+    var over=Math.max(0,km-15)*25; // 15 км по місту входять у базову ціну
+    kmv.textContent=km;
+    price.textContent=(base+add+over).toLocaleString('uk-UA')+' грн';
+  }
+  [car,dist,extra].forEach(function(el){el.addEventListener('input',calc)});
+  calc();
+  document.getElementById('f').addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('fields').style.display='none';
+    document.getElementById('done').style.display='block';
+  });
+})();
+</script>
+</body>
+</html>
